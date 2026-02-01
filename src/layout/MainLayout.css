@@ -1,0 +1,17 @@
+/* MainLayout.css */
+
+.main-layout-container {
+  display: flex;
+}
+
+.content-wrapper {
+  flex-grow: 1;
+  margin-left:0px;
+  transition: margin-left 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    margin-left: 0;
+  }
+}

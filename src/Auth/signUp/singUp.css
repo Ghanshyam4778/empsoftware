@@ -1,0 +1,214 @@
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.signup-container .bg-shapes {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.signup-container .bg-shape-1 {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: white;
+  border-radius: 50%;
+  top: -150px;
+  left: -150px;
+  animation: float 7s ease-in-out infinite;
+}
+
+.signup-container .bg-shape-2 {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: white;
+  border-radius: 50%;
+  bottom: -100px;
+  right: -100px;
+  animation: float 9s ease-in-out infinite reverse;
+}
+
+.signup-container .bg-shape-3 {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  right: -50px;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(30px) translateX(15px);
+  }
+}
+
+.signup-card {
+  max-width: 480px;
+  width: 90%;
+  border-radius: 24px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signup-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  transition: transform 0.3s ease;
+}
+
+.signup-icon-wrapper:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.signup-main-icon {
+  font-size: 40px;
+}
+
+.signup-card .header-title {
+  color: #2d3748;
+}
+
+.signup-card .role-btn {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signup-card .role-btn.active {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+  transform: scale(1.05);
+}
+
+.signup-card .role-btn:not(.active) {
+  background: #f7fafc;
+  color: #718096;
+}
+
+.signup-card .role-btn:hover:not(.active) {
+  background: #edf2f7;
+  transform: translateY(-2px);
+}
+
+.signup-card .role-icon-text {
+  font-size: 24px;
+}
+
+.signup-card .input-wrapper {
+  position: relative;
+}
+
+.signup-card .custom-input {
+  background: #f7fafc;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.signup-card .custom-input:focus {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+  background: #ffffff;
+  border-color: rgba(16, 185, 129, 0.3);
+  outline: none;
+}
+
+.signup-card .password-input {
+  padding-right: 45px !important;
+}
+
+.signup-card .input-icon {
+  color: #a0aec0;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.signup-card .toggle-password-btn {
+  color: #a0aec0;
+  font-size: 18px;
+  text-decoration: none;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.signup-card .toggle-password-btn:hover {
+  color: #10b981;
+  transform: scale(1.1);
+}
+
+.signup-card .submit-btn {
+  border-radius: 12px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.signup-card .submit-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left 0.5s ease;
+}
+
+.signup-card .submit-btn:hover::before {
+  left: 100%;
+}
+
+.signup-card .submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+}
+
+.signup-card .submit-btn:active {
+  transform: translateY(0);
+}
+
+.signup-card .footer-divider {
+  border-top: 1px solid #e2e8f0;
+}
+
+.signup-card .switch-link {
+  color: #10b981;
+  transition: color 0.2s ease;
+}
+
+.signup-card .switch-link:hover {
+  color: #059669;
+}

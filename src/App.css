@@ -1,0 +1,250 @@
+
+.content-wrapper {
+  flex-grow: 1;
+  margin-left: 10px; 
+  transition: margin-left 0.3s ease;
+}
+
+/* Dark Theme Styles */
+body.dark-theme {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+}
+
+body.dark-theme * {
+  color: #ffffff;
+  border-color: #444 !important;
+}
+
+body.dark-theme .card {
+  background-color: #2d2d2d !important;
+  border-color: #444 !important;
+}
+
+body.dark-theme .form-control,
+body.dark-theme .form-select {
+  background-color: #3d3d3d !important;
+  color: #ffffff !important;
+  border-color: #555 !important;
+}
+
+body.dark-theme .form-control::placeholder {
+  color: #999 !important;
+}
+
+body.dark-theme .form-control:focus,
+body.dark-theme .form-select:focus {
+  background-color: #3d3d3d !important;
+  color: #ffffff !important;
+  border-color: #0d6efd !important;
+}
+
+body.dark-theme .btn-primary {
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+}
+
+body.dark-theme .btn-primary:hover {
+  background-color: #0b5ed7 !important;
+}
+
+body.dark-theme .nav-link {
+  color: #ffffff !important;
+}
+
+body.dark-theme .nav-link:hover {
+  color: #0d6efd !important;
+}
+
+body.dark-theme .navbar,
+body.dark-theme .sidebar {
+  background-color: #2d2d2d !important;
+  border-color: #444 !important;
+}
+
+body.dark-theme .table {
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+body.dark-theme .table thead th {
+  background-color: #3d3d3d !important;
+  border-color: #444 !important;
+}
+
+body.dark-theme .table tbody tr:hover {
+  background-color: #3d3d3d !important;
+}
+
+body.dark-theme .alert {
+  background-color: #2d2d2d !important;
+  border-color: #444 !important;
+  color: #ffffff !important;
+}
+
+body.dark-theme .text-muted {
+  color: #999 !important;
+}
+
+body.dark-theme .bg-light {
+  background-color: #3d3d3d !important;
+}
+
+/* Broader dark-theme overrides for layout, navbar, footer, overlays */
+body.dark-theme .main-layout-container,
+body.dark-theme .content-wrapper,
+body.dark-theme main,
+body.dark-theme .p-4,
+body.dark-theme .top-navbar-custom,
+body.dark-theme .top-navbar-custom .navbar-search-group,
+body.dark-theme .top-navbar-custom .nav-icon-link,
+body.dark-theme .user-avatar,
+body.dark-theme footer,
+body.dark-theme .footer,
+body.dark-theme .offcanvas,
+body.dark-theme .offcanvas-header,
+body.dark-theme .offcanvas-body,
+body.dark-theme .dropdown-menu,
+body.dark-theme .modal-content,
+body.dark-theme .toast,
+body.dark-theme .accordion-button,
+body.dark-theme .accordion-item,
+body.dark-theme .card-header {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+body.dark-theme .top-navbar-custom {
+  background-color: #2d2d2d !important;
+  border-bottom: 1px solid #444 !important;
+}
+
+body.dark-theme .navbar-search-group {
+  background-color: #3a3a3a !important;
+  border: 1px solid #444 !important;
+}
+
+body.dark-theme footer {
+  background-color: transparent !important;
+  color: #adb5bd !important;
+  border-top: 1px solid #444 !important;
+}
+
+/* Dropdowns, modals, toasts */
+body.dark-theme .dropdown-menu,
+body.dark-theme .modal-content,
+body.dark-theme .toast {
+  background-color: #2d2d2d !important;
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+/* Ensure links and muted text fit dark theme */
+body.dark-theme a,
+body.dark-theme .nav-link,
+body.dark-theme .text-secondary,
+body.dark-theme .text-muted {
+  color: #e9ecef !important;
+}
+
+/* Buttons and input outlines */
+body.dark-theme .btn,
+body.dark-theme .btn-outline-secondary {
+  color: #ffffff !important;
+}
+
+body.dark-theme .form-check-input {
+  background-color: #3d3d3d !important;
+  border-color: #555 !important;
+}
+
+/* Make sure table cells and list groups are dark */
+body.dark-theme .list-group-item,
+body.dark-theme .table td,
+body.dark-theme .table th {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+/* Force more global dark backgrounds and text colors to avoid leftover white areas */
+body.dark-theme,
+html[data-bs-theme="dark"] body,
+body.dark-theme .main-layout-container,
+body.dark-theme .content-wrapper,
+body.dark-theme main,
+body.dark-theme .p-4,
+body.dark-theme .container,
+body.dark-theme .card,
+body.dark-theme .card-body,
+body.dark-theme .card-header,
+body.dark-theme .breadcrumb,
+body.dark-theme .list-group,
+body.dark-theme .list-group-item,
+body.dark-theme .page-header,
+body.dark-theme .bg-white,
+body.dark-theme .bg-light,
+body.dark-theme .section,
+body.dark-theme .panel {
+  background-color: #1e1e1e !important;
+  color: #e9ecef !important;
+  border-color: #333 !important;
+}
+
+/* Utility overrides for common classes that may introduce white backgrounds */
+body.dark-theme .bg-white,
+body.dark-theme .bg-light,
+body.dark-theme .card.bg-white,
+body.dark-theme .card.bg-light,
+html[data-bs-theme="dark"] .bg-white,
+html[data-bs-theme="dark"] .bg-light {
+  background-color: #1e1e1e !important;
+}
+
+/* Strongly override common inline-style-prone components */
+body.dark-theme .top-navbar-custom,
+body.dark-theme .navbar,
+body.dark-theme .sidebar-desktop-fixed,
+body.dark-theme .offcanvas,
+body.dark-theme .offcanvas-body,
+body.dark-theme footer,
+body.dark-theme .footer,
+body.dark-theme .toast,
+body.dark-theme .modal-content,
+body.dark-theme .dropdown-menu,
+body.dark-theme .popover {
+  background-color: #1f1f1f !important;
+  color: #e9ecef !important;
+  border-color: #333 !important;
+}
+
+/* Inputs, selects, textareas */
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select,
+body.dark-theme .form-control,
+body.dark-theme .form-select {
+  background-color: #2b2b2b !important;
+  color: #e9ecef !important;
+  border-color: #444 !important;
+}
+
+/* Buttons */
+body.dark-theme .btn,
+body.dark-theme .btn-outline-secondary,
+body.dark-theme .btn-outline-primary {
+  color: #ffffff !important;
+}
+
+/* Ensure images/avatars with light backgrounds get a container background */
+body.dark-theme img {
+  background-color: transparent !important;
+}
+
+/* Increase specificity for any remaining white backgrounds */
+body.dark-theme *[style*="background"] {
+  background-color: inherit !important;
+}
+
+

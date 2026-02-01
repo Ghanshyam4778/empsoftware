@@ -1,0 +1,46 @@
+/* TopNavbar.css */
+.top-navbar-custom {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dee2e6;
+  height: 70px;
+  padding: 0 1rem;
+}
+
+.navbar-search-group {
+  background-color: #f1f3f5;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #dee2e6;
+}
+
+.navbar-search-group .input-group-text {
+  background: transparent;
+  border: none;
+  color: #6c757d;
+}
+
+.navbar-search-group input {
+  background: transparent;
+  border: none;
+}
+
+.nav-icon-link {
+  position: relative;
+  color: #6c757d !important;
+  margin: 0 5px;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 5px;
+  right: 2px;
+  font-size: 0.65rem;
+  padding: 0.35em 0.5em;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}

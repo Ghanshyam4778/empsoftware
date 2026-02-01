@@ -1,0 +1,82 @@
+.dashboard-container {
+    padding: 20px;
+}
+
+.chart-card {
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.chart-header {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chart-title {
+    font-weight: bold;
+    margin: 0;
+}
+
+.range-button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.range-btn {
+    padding: 8px 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    background-color: #f3f4f6;
+    color: #000000;
+}
+
+.range-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.range-btn.active {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.chart-wrapper {
+    width: 100%;
+    height: 350px;
+}
+
+.income-card {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.chart-center-label {
+    font-size: 14px;
+    fill: #6b7280;
+    font-weight: 500;
+}
+
+.chart-center-value {
+    font-size: 22px;
+    fill: #111827;
+    font-weight: bold;
+}
+.chart-card, .income-card {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.chart-wrapper, .pie-wrapper {
+    flex-grow: 1; 
+    min-height: 350px;
+}

@@ -1,0 +1,199 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-shapes {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.bg-shape-1 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: white;
+  border-radius: 50%;
+  top: -100px;
+  left: -100px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.bg-shape-2 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: white;
+  border-radius: 50%;
+  bottom: -50px;
+  right: -50px;
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+}
+
+.login-card {
+  max-width: 600px;
+  width: 90%;
+  border-radius: 24px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.role-icon {
+  width: 70px;
+  height: 70px;
+  font-size: 32px;
+  transition: transform 0.3s ease;
+}
+
+.role-icon:hover {
+  transform: scale(1.1);
+}
+
+.header-title {
+  color: #2d3748;
+}
+
+.role-btn {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.role-btn.active {
+  background: var(--bs-primary) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  transform: scale(1.05);
+}
+
+.role-btn:not(.active) {
+  background: #f7fafc;
+  color: #718096;
+}
+
+.role-btn:hover:not(.active) {
+  background: #edf2f7;
+  transform: translateY(-2px);
+}
+
+.role-icon-text {
+  font-size: 24px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.custom-input {
+  background: #f7fafc;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.custom-input:focus {
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  background: #ffffff;
+  border-color: rgba(102, 126, 234, 0.3);
+  outline: none;
+}
+
+.password-input {
+  padding-right: 45px !important;
+}
+
+.input-icon {
+  color: #a0aec0;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.toggle-password-btn {
+  color: #a0aec0;
+  font-size: 18px;
+  text-decoration: none;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.toggle-password-btn:hover {
+  color: #667eea;
+  transform: scale(1.1);
+}
+
+.submit-btn {
+  border-radius: 12px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.submit-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left 0.5s ease;
+}
+
+.submit-btn:hover::before {
+  left: 100%;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.footer-divider {
+  border-top: 1px solid #e2e8f0;
+}
+
+.switch-link {
+  color: #667eea;
+  transition: color 0.2s ease;
+}
+
+.switch-link:hover {
+  color: #764ba2;
+}
